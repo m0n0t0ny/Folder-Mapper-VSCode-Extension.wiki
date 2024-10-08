@@ -1,7 +1,3 @@
-[Le sezioni precedenti rimangono invariate]
-
-## Depth Limiter
-
 The Depth Limiter feature allows you to control how deep Folder Mapper will go into your project's directory structure when creating a map.
 This gives you precise control over the level of detail shown in your project maps.
 
