@@ -10,13 +10,10 @@ Welcome to the official wiki for the Folder Mapper VSCode Extension!
 4. [Usage](#usage)
 5. [Configuration](#configuration)
 6. [Ignore Patterns](#ignore-patterns)
-7. [AI-Assisted Coding Integration](#ai-assisted-coding-integration)
-8. [Depth Limiter](#depth-limiter)
-9. [Custom Ignore Presets](#custom-ignore-presets)
-10. [Troubleshooting](#troubleshooting)
-11. [Contributing](#contributing)
-12. [Changelog](#changelog)
-13. [License](#license)
+7. [Troubleshooting](#troubleshooting)
+8. [Contributing](#contributing)
+9. [Changelog](#changelog)
+10. [License](#license)
 
 ## Introduction
 
@@ -56,11 +53,6 @@ You can customize Folder Mapper's behavior through VS Code's settings:
 2. Search for "Folder Mapper"
 3. Adjust the settings according to your preferences
 
-Available settings include:
-- `folderMapper.maxDepth`: Maximum depth for folder mapping (default: 5)
-- `folderMapper.excludePatterns`: Array of glob patterns to exclude from mapping
-- `folderMapper.includeHiddenFiles`: Whether to include hidden files in the map (default: false)
-
 ## Ignore Patterns
 
 Folder Mapper supports .gitignore-like exclusion patterns. Create a `.foldermapignore` file in your project root to specify exclusion rules. Here are some examples:
@@ -99,7 +91,18 @@ If you encounter any issues while using Folder Mapper, try these steps:
 3. Check your `.foldermapignore` file for syntax errors
 4. Verify that your VS Code settings are correct
 
-If problems persist, please [open an issue](https://github.com/m0n0t0ny/Folder-Mapper-VSCode-Extension/issues) on our GitHub repository.
+If problems persist, please [open an issue](https://github.com/YourUsername/folder-mapper/issues) on our GitHub repository.
+
+## Contributing
+
+We welcome contributions to Folder Mapper! If you'd like to contribute:
+
+1. Fork the repository
+2. Create a new branch for your feature or bugfix
+3. Make your changes
+4. Submit a pull request
+
+Please ensure your code adheres to our coding standards and includes appropriate tests.
 
 ## Changelog
 
@@ -108,88 +111,10 @@ If problems persist, please [open an issue](https://github.com/m0n0t0ny/Folder-M
 - Improved performance for large projects
 - Fixed minor UI bugs
 
-[View full changelog](https://github.com/YourUsername/folder-mapper/blob/main/CHANGELOG.md)
-
 ## License
 
-Folder Mapper is released under the MIT License. See the [LICENSE](https://github.com/YourUsername/folder-mapper/blob/main/LICENSE) file for details.
+Folder Mapper is released under the MIT License. See the [LICENSE](https://github.com/m0n0t0ny/Folder-Mapper-VSCode-Extension/blob/main/LICENSE) file for details.
 
 ---
 
-For more information or support, visit our [GitHub repository](https://github.com/YourUsername/folder-mapper) or contact us at support@foldermapper.com.
-
-## AI-Assisted Coding Integration
-
-Folder Mapper is designed to enhance the workflow of developers using AI coding assistants. Here's how it can benefit your AI-assisted coding process:
-
-1. **Context Provision**: Quickly generate a project structure that you can share with AI agents, providing them with a clear understanding of your project layout.
-
-2. **Focused Discussions**: Use the map to guide conversations with AI, pointing to specific areas of your project that need attention.
-
-3. **Efficient Navigation**: Rapidly locate files and directories when following AI suggestions, reducing time spent searching for relevant code.
-
-4. **Exclusion of Sensitive Data**: Utilize ignore patterns to exclude sensitive or irrelevant information from your project maps, ensuring that you only share necessary details with AI tools.
-
-5. **Integration with AI Workflows**: Many AI coding assistants can use the generated map as a reference, improving their understanding of your project's architecture and relationships between different components.
-
-## Depth Limiter
-
-The Depth Limiter feature allows you to control the level of detail in your project maps:
-
-1. **Customizable Depth**: Set a maximum depth for folder mapping using the `folderMapper.maxDepth` setting in VS Code preferences.
-
-2. **Performance Optimization**: Limit the depth for large projects to improve mapping speed and reduce resource usage.
-
-3. **Focused Mapping**: Create high-level overviews or detailed deep-dives by adjusting the depth limit as needed.
-
-4. **Dynamic Adjustment**: Change the depth limit on-the-fly for different mapping scenarios without modifying your ignore files.
-
-To use the Depth Limiter:
-
-1. Go to File > Preferences > Settings
-2. Search for "Folder Mapper"
-3. Find the `folderMapper.maxDepth` setting
-4. Set your desired maximum depth (e.g., 3 for a high-level overview, 10 for a detailed map)
-
-## Custom Ignore Presets
-
-Custom Ignore Presets allow you to create and switch between different sets of ignore patterns for various situations and projects:
-
-1. **Create Presets**: Define multiple `.foldermapignore` files for different scenarios (e.g., `.foldermapignore.frontend`, `.foldermapignore.backend`).
-
-2. **Easy Switching**: Use the command palette to quickly switch between presets without manually editing your ignore file.
-
-3. **Project-Specific Presets**: Store presets in your project repository to share with team members or use across different machines.
-
-4. **Global Presets**: Create global presets that can be applied to any project.
-
-To create and use Custom Ignore Presets:
-
-1. Create multiple `.foldermapignore` files with different prefixes (e.g., `minimal.foldermapignore`, `full.foldermapignore`).
-
-2. Use the command palette (Ctrl+Shift+P) and type "Folder Mapper: Select Ignore Preset" to choose a preset.
-
-3. Create global presets by placing `.foldermapignore` files in the Folder Mapper extension directory.
-
-Example preset for a minimal map (`minimal.foldermapignore`):
-```
-node_modules/
-*.log
-.git/
-dist/
-build/
-```
-
-Example preset for a full map with only sensitive data excluded (`.foldermapignore.full`):
-```
-.env
-**/password*.txt
-```
-
-By using Custom Ignore Presets, you can quickly adapt your project mapping to different scenarios, whether you're doing a code review, planning refactoring, or sharing your project structure with an AI assistant.
-
-[Sections 10-13 remain unchanged]
-
----
-
-For more information or support, visit our [GitHub repository](https://github.com/YourUsername/folder-mapper) or contact us at support@foldermapper.com.
+For more information or support, visit our [GitHub repository](https://github.com/m0n0t0ny/Folder-Mapper-VSCode-Extension) or contact me at [anto.bertu@gmail.com](mailto:anto.bertu@gmail.com).
