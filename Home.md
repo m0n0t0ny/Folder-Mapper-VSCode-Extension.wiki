@@ -1,3 +1,4 @@
+![](https://i.imgur.com/mbzKCXS.png)
 # Folder Mapper VSCode Extension
 
 Welcome to the official wiki for Folder Mapper (VSCode Extension)!
